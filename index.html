@@ -37,7 +37,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-color:var(--yel);te
   <a class="logo" href="#top" aria-label="Highway 99 Digital home">
     <svg viewBox="0 0 34 38" aria-hidden="true"><path d="M17 1C10 1 3 4 1 9c3 2 3 6 1 10-2 6 4 14 15 18 11-4 17-12 15-18-2-4-2-8 1-10C31 4 24 1 17 1z" fill="#fff"/><path d="M17 4C11 4 6 6 4 9.5c2 2.5 2 6 .5 9.5-1.6 5 3 11 12.5 14.6C26.5 30 31 24 29.5 19c-1.5-3.5-1.5-7 .5-9.5C28 6 23 4 17 4z" fill="#00663f"/><text x="17" y="25" text-anchor="middle" font-family="Overpass,sans-serif" font-weight="900" font-size="14" fill="#fff">99</text></svg>
     Highway 99 Digital</a>
-  <div class="links"><a href="#services">Services</a><a href="#how">How it works</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#services">Services</a><a href="#how">How it works</a><a href="#samples">Samples</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <style>
@@ -57,7 +57,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-color:var(--yel);te
     <div>
       <h1>Websites and social ads for Central Valley businesses.</h1>
       <p>We build fast, good-looking websites and run the Facebook and Instagram ads that bring people through your door, from Bakersfield to Sacramento.</p>
-      <div class="cta"><a class="btn y" href="#contact">Get a free quote</a><a class="btn" href="#work">See our work</a></div>
+      <div class="cta"><a class="btn y" href="#contact">Get a free quote</a><a class="btn" href="#samples">See sample sites</a></div>
     </div>
   </div>
   <div class="scene" role="img" aria-label="A freeway at dusk with a green overhead sign reading Highway 99 Digital, Websites and Social Ads, next exit">
@@ -133,6 +133,102 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:900;margin-bottom:12px}
   </ol>
 </div></section>
 
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display&family=Fredoka:wght@600&display=swap" rel="stylesheet">
+<style>
+#samples{background:#1d2124;color:#fff}
+#samples .exit{box-shadow:0 0 0 2px #1d2124}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;margin:0 0 22px;scrollbar-width:thin}
+.chip{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #5b6468;background:transparent;color:#fff;font:600 15px Overpass,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--yel);border-color:var(--yel);color:#12201a}
+.chip:focus-visible,.ctrl button:focus-visible,.track:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px;align-items:center}
+.browser{border-radius:12px;overflow:hidden;box-shadow:0 22px 44px rgba(0,0,0,.45);background:#fff}
+.bbar{display:flex;align-items:center;gap:6px;padding:8px 12px;background:#e6e8ea}
+.bbar i{width:10px;height:10px;border-radius:50%;background:#c4c8cc}
+.bbar span{margin-left:8px;flex:1;background:#fff;border-radius:6px;padding:2px 12px;font:13px Overpass,sans-serif;color:#555;white-space:nowrap;overflow:hidden}
+.site{background:var(--b);color:var(--k)}
+.site header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;font:400 20px/1 var(--f)}
+.site header small{font:600 12px Overpass,sans-serif;opacity:.75;white-space:nowrap}
+.shero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:12px;align-items:center;padding:6px 18px 16px}
+.shero h4{font:400 clamp(24px,2.8vw,34px)/1.05 var(--f);margin:0 0 8px}
+.shero p{font:14px/1.4 Overpass,sans-serif;margin:0 0 12px;opacity:.85}
+.shero b{display:inline-block;background:var(--a);color:var(--ak);font:800 13px Overpass,sans-serif;padding:9px 14px;border-radius:6px}
+.shero svg{width:100%;height:auto;max-height:150px}
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 18px 18px}
+.sgrid div{background:var(--c);border-radius:6px;padding:10px;font:13px/1.3 Overpass,sans-serif}
+.sgrid strong{display:block}.sgrid em{font-style:normal;opacity:.75;white-space:nowrap}
+.info h3{font-size:30px;font-weight:900;margin:0 0 4px;color:#fff}
+.info .for{color:#c9d3cd;margin:0 0 6px}
+.info h5{font-size:15px;margin:18px 0 6px;color:var(--yel)}
+.info ul{margin:0;padding-left:20px;color:#eef3ef}.info li{margin:4px 0}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px}
+.ctrl button{min-height:44px;padding:0 18px;border-radius:8px;border:2px solid #fff;background:transparent;color:#fff;font:800 15px Overpass,sans-serif;cursor:pointer}
+.ctrl #shuf{background:var(--yel);border-color:var(--yel);color:#12201a}
+.ctrl .count{color:#c9d3cd;margin-inline-start:auto}
+.disc{font-size:13px;color:#a9b3ae;margin:16px 0 0}
+@media(max-width:820px){.slide{grid-template-columns:minmax(0,1fr);align-items:start}}
+@media(max-width:600px){.sgrid,.shero{grid-template-columns:minmax(0,1fr)}.shero svg{max-height:100px}.ctrl .count{margin-inline-start:0;width:100%}}
+</style>
+<section class="band" id="samples"><div class="wrap">
+  <span class="exit"><b>EXIT 3</b> Sample sites</span>
+  <h2 style="color:#fff">Flip through what we can build.</h2>
+  <p class="lead" style="color:#c9d3cd">Pick a business type to see a starting design. Every one is a starting point: your site gets your name, photos, prices and colors, plus any changes you want.</p>
+  <div class="chips" id="chips" role="group" aria-label="Business type"></div>
+  <div class="track" id="track" tabindex="0" aria-label="Sample websites, use left and right arrow keys"></div>
+  <div class="ctrl"><button id="prev" type="button">‹ Previous</button><button id="next" type="button">Next ›</button><button id="shuf" type="button">Shuffle</button><span class="count" id="count" aria-live="polite"></span></div>
+  <p class="disc">Sample designs for made-up businesses, with example prices.</p>
+</div></section>
+<script>{
+const T=[
+{lab:'Auto body',fr:'For auto body and collision shops',name:'Valley Collision & Paint',b:'#16181b',k:'#ffffff',a:'#e63228',ak:'#ffffff',c:'#24272b',f:'Bebas Neue,sans-serif',h:'Wrecked? We’ll make it look new.',p:'Collision repair, paint and dent removal. We work with every insurance company.',cta:'Get a free estimate',it:[['Collision repair','All insurance'],['Paint & refinish','Color matched'],['Dent removal','From $75']],ic:'car',on:['Estimate request form with photo upload','Before-and-after gallery','Insurance companies you work with','Hours, map and click-to-call']},
+{lab:'Barbershop',fr:'For barbershops',name:'Fade Lane Barbershop',b:'#0f0f0f',k:'#f3e9d2',a:'#d4a537',ak:'#0f0f0f',c:'#1f1f1f',f:'Bebas Neue,sans-serif',h:'Fresh cuts. No long wait.',p:'Fades, tapers and beard work. Walk-ins welcome, or book your chair online.',cta:'Book a chair',it:[['Fade','$30'],['Cut & beard','$40'],['Kids cut','$20']],ic:'scissors',on:['Online booking button','Price list','Barber profiles with their best cuts','Instagram feed']},
+{lab:'Hair salon',fr:'For hair and nail salons',name:'Bloom Hair Studio',b:'#fbeef0',k:'#4a1d3a',a:'#b23a73',ak:'#ffffff',c:'#ffffff',f:'DM Serif Display,serif',h:'Color, cuts and styling you’ll love.',p:'Balayage, blowouts and bridal hair by appointment.',cta:'Book now',it:[['Women’s cut','$45'],['Balayage','From $150'],['Blowout','$35']],ic:'dryer',on:['Booking with stylist choice','Service menu with prices','Gallery of your work','Gift card info']},
+{lab:'Day spa',fr:'For day spas and massage',name:'Stillwater Day Spa',b:'#e8f0ec',k:'#1f3a33',a:'#2f6f5e',ak:'#ffffff',c:'#ffffff',f:'DM Serif Display,serif',h:'Slow down. You’ve earned it.',p:'Massage, facials and body treatments in a quiet space.',cta:'Book a treatment',it:[['Massage','60 min · $90'],['Facial','$75'],['Couples package','$190']],ic:'stones',on:['Treatment menu','Packages and memberships','Gift cards','Booking button']},
+{lab:'HVAC & plumbing',fr:'For HVAC, plumbing and electrical',name:'CoolFlow Heating & Air',b:'#ffffff',k:'#0b2545',a:'#ff6b1a',ak:'#ffffff',c:'#e8f1fb',f:'Overpass,sans-serif;font-weight:900',h:'AC out? We’re on the way.',p:'Same-day AC repair, new systems and plumbing across the Valley.',cta:'Call now',it:[['AC repair','Same day'],['New systems','Free quote'],['Plumbing','24/7']],ic:'ac',on:['Big call-now button','Cities you serve','Financing info','License number and real reviews']},
+{lab:'Taqueria',fr:'For restaurants and food trucks',name:'Tacos El Valle',b:'#ffd23f',k:'#2b1b0e',a:'#d62828',ak:'#ffffff',c:'#fff4c2',f:'Fredoka,sans-serif',h:'Street tacos made fresh daily.',p:'Asada, pastor, birria and more. Find the truck or order ahead.',cta:'See the menu',it:[['Asada taco','$2.50'],['Birria plate','$14'],['Agua fresca','$4']],ic:'taco',on:['Full menu with prices','Where the truck is today','Hours and map','Online ordering link']},
+{lab:'Landscaping',fr:'For landscaping and tree service',name:'Greenline Landscaping',b:'#f4f7ef',k:'#1e3a1e',a:'#3a7d2c',ak:'#ffffff',c:'#ffffff',f:'Overpass,sans-serif;font-weight:900',h:'Yards your neighbors will notice.',p:'Lawn care, drought-friendly landscaping and tree trimming.',cta:'Get a free quote',it:[['Weekly mowing','From $35'],['Tree trimming','Free quote'],['Drip irrigation','Installed']],ic:'tree',on:['Before-and-after photos','Quote request form','Cities you serve','Seasonal specials']},
+{lab:'Dog grooming',fr:'For dog groomers and pet care',name:'Sudsy Paws Grooming',b:'#e6f7f7',k:'#103d40',a:'#f2a900',ak:'#103d40',c:'#ffffff',f:'Fredoka,sans-serif',h:'Happy pups, fresh cuts.',p:'Baths, haircuts and nail trims for dogs of every size.',cta:'Book a groom',it:[['Bath & brush','From $40'],['Full groom','From $65'],['Nail trim','$15']],ic:'paw',on:['Booking by dog size','Prices by breed','Gallery of groomed pups','Vaccination policy']},
+{lab:'Party rentals',fr:'For party and event rentals',name:'Jump Time Party Rentals',b:'#2a1758',k:'#ffffff',a:'#ff8a00',ak:'#2a1758',c:'#3a2470',f:'Fredoka,sans-serif',h:'Bounce houses, tables and chairs, delivered.',p:'Everything for birthdays and quinceañeras, set up and picked up.',cta:'Check availability',it:[['Bounce house','$150/day'],['Table + 6 chairs','$18'],['Canopy 20×20','$120']],ic:'balloons',on:['Rental catalog with photos','Availability request form','Delivery area and fees','Package deals']}
+];
+const MINE=['Your business name, logo and colors','Your own photos, services and prices','Pages added or removed to fit how you work','English, Spanish or both'];
+const I={
+car:function(t){return '<rect x="18" y="56" width="124" height="32" rx="12" fill="'+t.a+'"/><path d="M44 58l16-24h42l18 24z" fill="'+t.a+'"/><path d="M62 39h16v17H52zM84 39h16l12 17H84z" fill="#cfe3f5"/><circle cx="50" cy="90" r="15" fill="#000"/><circle cx="50" cy="90" r="6" fill="#999"/><circle cx="112" cy="90" r="15" fill="#000"/><circle cx="112" cy="90" r="6" fill="#999"/>'},
+scissors:function(t){return '<g stroke="'+t.a+'" stroke-width="8" fill="none" stroke-linecap="round"><circle cx="40" cy="82" r="16"/><circle cx="62" cy="104" r="12"/><path d="M52 72L136 24M70 96l70-46"/></g>'},
+dryer:function(t){return '<circle cx="60" cy="50" r="32" fill="'+t.a+'"/><circle cx="60" cy="50" r="13" fill="'+t.c+'"/><rect x="86" y="37" width="52" height="26" rx="7" fill="'+t.a+'"/><rect x="50" y="78" width="20" height="38" rx="8" fill="'+t.k+'"/>'},
+stones:function(t){return '<ellipse cx="80" cy="102" rx="52" ry="12" fill="'+t.k+'" opacity=".85"/><ellipse cx="80" cy="82" rx="40" ry="11" fill="'+t.a+'"/><ellipse cx="80" cy="64" rx="27" ry="9" fill="'+t.k+'" opacity=".7"/><path d="M80 54C70 32 86 14 108 12 106 34 96 50 80 54z" fill="'+t.a+'"/>'},
+ac:function(t){return '<rect x="18" y="28" width="124" height="74" rx="10" fill="'+t.k+'"/><path d="M32 48h58M32 61h58M32 74h58M32 87h58" stroke="'+t.c+'" stroke-width="4"/><circle cx="117" cy="65" r="17" fill="'+t.a+'"/><path d="M117 52v26M106 58l22 14M106 72l22-14" stroke="#fff" stroke-width="3"/>'},
+taco:function(t){return '<path d="M22 100a58 58 0 0 1 116 0" stroke="'+t.a+'" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M30 100a50 50 0 0 1 100 0" stroke="#3a7d2c" stroke-width="5" fill="none" stroke-dasharray="10 6"/><path d="M36 102a44 44 0 0 1 88 0z" fill="#f2c14e" stroke="'+t.k+'" stroke-width="3"/>'},
+tree:function(t){return '<rect x="0" y="98" width="160" height="22" rx="4" fill="'+t.a+'" opacity=".45"/><rect x="74" y="58" width="12" height="44" fill="#7a5230"/><circle cx="80" cy="46" r="32" fill="'+t.a+'"/><circle cx="32" cy="92" r="14" fill="'+t.a+'"/><circle cx="128" cy="90" r="16" fill="'+t.a+'"/>'},
+paw:function(t){return '<ellipse cx="80" cy="84" rx="29" ry="24" fill="'+t.a+'"/><circle cx="45" cy="54" r="12" fill="'+t.a+'"/><circle cx="66" cy="34" r="12" fill="'+t.a+'"/><circle cx="94" cy="34" r="12" fill="'+t.a+'"/><circle cx="115" cy="54" r="12" fill="'+t.a+'"/>'},
+balloons:function(t){return '<path d="M50 72l30 44M82 62l-2 54M114 72l-34 44" stroke="'+t.k+'" stroke-width="2" fill="none"/><ellipse cx="50" cy="48" rx="22" ry="26" fill="'+t.a+'"/><ellipse cx="82" cy="36" rx="22" ry="26" fill="#ffd23f"/><ellipse cx="114" cy="48" rx="22" ry="26" fill="#2ec4b6"/>'}
+};
+const li=function(a){return a.map(function(x){return '<li>'+x+'</li>'}).join('')};
+const chips=document.getElementById('chips'),track=document.getElementById('track'),count=document.getElementById('count');
+chips.innerHTML=T.map(function(t,i){return '<button type="button" class="chip" data-i="'+i+'" aria-pressed="false">'+t.lab+'</button>'}).join('');
+track.innerHTML=T.map(function(t,i){return '<article class="slide" aria-label="'+t.lab+' sample">'+
+ '<div class="browser" aria-hidden="true"><div class="bbar"><i></i><i></i><i></i><span>www.yourbusiness.com</span></div>'+
+ '<div class="site" style="--b:'+t.b+';--k:'+t.k+';--a:'+t.a+';--ak:'+t.ak+';--c:'+t.c+';--f:'+t.f.split(';')[0]+'">'+
+ '<header><span style="'+(t.f.indexOf('900')>0?'font-weight:900':'')+'">'+t.name+'</span><small>Services · About · Contact</small></header>'+
+ '<div class="shero"><div><h4 style="'+(t.f.indexOf('900')>0?'font-weight:900':'')+'">'+t.h+'</h4><p>'+t.p+'</p><b>'+t.cta+'</b></div><svg viewBox="0 0 160 120">'+I[t.ic](t)+'</svg></div>'+
+ '<div class="sgrid">'+t.it.map(function(x){return '<div><strong>'+x[0]+'</strong><em>'+x[1]+'</em></div>'}).join('')+'</div></div></div>'+
+ '<div class="info"><h3>'+t.lab+'</h3><p class="for">'+t.fr+'</p><h5>What’s on it</h5><ul>'+li(t.on)+'</ul><h5>Make it yours</h5><ul>'+li(MINE)+'</ul></div></article>'}).join('');
+const slides=track.querySelectorAll('.slide');
+const smooth=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cur=0;
+const mark=function(i){cur=i;chips.querySelectorAll('.chip').forEach(function(c,j){c.setAttribute('aria-pressed',j===i?'true':'false')});count.textContent=(i+1)+' of '+T.length+' · '+T[i].lab;};
+const go=function(i){i=(i+T.length)%T.length;track.scrollTo({left:slides[i].offsetLeft-slides[0].offsetLeft,behavior:smooth?'smooth':'auto'});mark(i);const c=chips.children[i];if(c)chips.scrollTo({left:c.offsetLeft-chips.offsetLeft-16,behavior:smooth?'smooth':'auto'});};
+let tm;track.addEventListener('scroll',function(){clearTimeout(tm);tm=setTimeout(function(){const w=slides[0].offsetWidth+20;const i=Math.round(track.scrollLeft/w);if(i!==cur&&i>=0&&i<T.length)mark(i);},80)});
+chips.addEventListener('click',function(e){const b=e.target.closest('.chip');if(b)go(+b.dataset.i)});
+document.getElementById('prev').addEventListener('click',function(){go(cur-1)});
+document.getElementById('next').addEventListener('click',function(){go(cur+1)});
+document.getElementById('shuf').addEventListener('click',function(){let n=cur;while(n===cur)n=Math.floor(Math.random()*T.length);go(n)});
+track.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+window.addEventListener('resize',function(){track.scrollTo({left:slides[cur].offsetLeft-slides[0].offsetLeft})});
+mark(0);
+}</script>
+
 <style>
 .proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
 .proj article{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
@@ -146,7 +242,7 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:900;margin-bottom:12px}
 .open strong{display:block;color:var(--ink);font-size:22px;margin-bottom:6px}
 </style>
 <section class="band" id="work"><div class="wrap">
-  <span class="exit"><b>EXIT 3</b> Work</span>
+  <span class="exit"><b>EXIT 4</b> Work</span>
   <h2>Recent projects.</h2>
   <p class="lead">Real sites for real Valley businesses.</p>
   <div class="proj">
@@ -169,7 +265,7 @@ footer{background:#003822;color:#cfe3d8;padding:22px max(5vw,16px);font-size:14p
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 </style>
 <section class="band" id="contact"><div class="wrap">
-  <span class="exit" style="box-shadow:none"><b>EXIT 4</b> Contact</span>
+  <span class="exit" style="box-shadow:none"><b>EXIT 5</b> Contact</span>
   <h2>Ready to get more customers?</h2>
   <p style="max-width:56ch;margin:0">Send a quick message with your business name and what you're looking for. Quotes are free and there's no pressure.</p>
   <div class="ct">
