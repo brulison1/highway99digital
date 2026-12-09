@@ -7,7 +7,7 @@
 <meta name="claude:search" content="A sharp black, green and yellow one-page website for a Central Valley studio that builds websites and runs social media ads for local businesses. Glowing highway light trails, a rotating headline, a bento grid of services, a live showroom where illustrated sample business sites run inside a clickable desktop or phone screen with booking, quotes and carts, a name-and-color customizer, and a before-and-after drag slider.">
 <meta name="description" content="Highway 99 Digital builds websites and runs social media ads for small businesses in Fresno, Clovis and the Central Valley.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@900&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Bebas+Neue&family=DM+Serif+Display&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Overpass:wght@900&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Bebas+Neue&family=DM+Serif+Display&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 /* VOICE: sharp, fast, confident: a local studio that ships.
@@ -49,16 +49,24 @@ html.js .rv.in{opacity:1;transform:none}
 .prog svg{display:block;width:100%;height:100%;overflow:visible}
 .prog .wl{transform-box:fill-box;transform-origin:center;animation:spin .45s linear infinite;animation-play-state:paused}
 .prog.go .wl{animation-play-state:running}
-.prog .d{position:absolute;left:5px;bottom:-2px;width:6px;height:6px;border-radius:50%;background:rgba(214,196,160,.8);filter:blur(.7px);opacity:0;pointer-events:none}
-.prog .d.f{left:26px;width:4px;height:4px}
-.prog.go .d{animation:dust .7s ease-out infinite}
-.prog.go .d:nth-of-type(2){animation-name:dust2;animation-delay:.18s}
-.prog.go .d:nth-of-type(3){animation-delay:.35s}
-.prog.go .d:nth-of-type(4){animation-name:dust2;animation-delay:.52s}
-.prog.go .d.f{animation-duration:.6s}
-.prog.go .d.f:nth-of-type(6){animation-name:dust2;animation-delay:.3s}
-@keyframes dust{0%{opacity:.85;transform:translate(0,0) scale(.5)}100%{opacity:0;transform:translate(-22px,-7px) scale(2.4)}}
-@keyframes dust2{0%{opacity:.75;transform:translate(0,0) scale(.4)}100%{opacity:0;transform:translate(-16px,-11px) scale(2)}}
+.prog .d{position:absolute;left:5px;bottom:-3px;width:7px;height:7px;border-radius:50%;background:#c6c6c6;box-shadow:inset -1px -1px 0 rgba(0,0,0,.18);opacity:0;pointer-events:none}
+.prog .d.l{left:3px;width:10px;height:10px}
+.prog .d.f{left:29.5px;width:6px;height:6px}
+.prog .g1{background:#efefef}.prog .g2{background:#c6c6c6}.prog .g3{background:#9a9a9a}.prog .g4{background:#6b6b6b}
+.prog.go .d{animation:dust .85s cubic-bezier(.2,.7,.3,1) infinite}
+.prog.go .d:nth-of-type(2){animation-name:dust2;animation-delay:.1s}
+.prog.go .d:nth-of-type(3){animation-name:dust3;animation-delay:.22s}
+.prog.go .d:nth-of-type(4){animation-delay:.36s}
+.prog.go .d:nth-of-type(5){animation-name:dust2;animation-delay:.5s}
+.prog.go .d:nth-of-type(6){animation-name:dust3;animation-delay:.64s}
+.prog.go .d.f{animation-duration:.7s}
+.prog.go .d:nth-of-type(7){animation-name:dust2;animation-delay:.05s}
+.prog.go .d:nth-of-type(8){animation-delay:.22s}
+.prog.go .d:nth-of-type(9){animation-name:dust3;animation-delay:.4s}
+.prog.go .d:nth-of-type(10){animation-name:dust2;animation-delay:.55s}
+@keyframes dust{0%{opacity:.95;transform:translate(0,0) scale(.45)}60%{opacity:.6}100%{opacity:0;transform:translate(-30px,-9px) scale(2.6)}}
+@keyframes dust2{0%{opacity:.9;transform:translate(0,0) scale(.4)}60%{opacity:.55}100%{opacity:0;transform:translate(-22px,-17px) scale(2.2)}}
+@keyframes dust3{0%{opacity:.9;transform:translate(2px,0) scale(.5)}60%{opacity:.5}100%{opacity:0;transform:translate(-38px,-4px) scale(3)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}html.js .rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -68,16 +76,16 @@ html.js .rv.in{opacity:1;transform:none}
 .nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(3,5,4,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .nav::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--g),var(--y) 50%,var(--g))}
 .nav .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:10px 22px;padding:15px max(5vw,16px) 12px}
-.logo{display:flex;align-items:center;gap:10px;font:900 18px Plus Jakarta Sans,sans-serif;text-decoration:none;margin-right:auto;white-space:nowrap}
-.logo svg{width:30px;height:34px;flex:none}
+.logo{display:flex;align-items:center;gap:10px;font:800 17px Archivo,sans-serif;font-stretch:125%;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo svg{width:36px;height:41px;flex:none;overflow:visible}
 .nav .links{display:flex;gap:2px 4px}
 .nav .links a{text-decoration:none;font-size:15px;font-weight:600;color:var(--mut);padding:8px 12px;border-radius:6px}
 .nav .links a:hover{color:var(--g);background:rgba(34,224,122,.08)}
 .nav .btn{min-height:42px;padding:0 18px;font-size:15px;box-shadow:3px 3px 0 var(--g)}
-@media(max-width:820px){.nav .links{display:none}.nav .in{gap:10px;padding:13px 16px 10px}.nav .btn{padding:0 14px;min-height:40px;font-size:14px}.logo{font-size:16px;gap:8px}.logo svg{width:26px;height:30px}}
+@media(max-width:820px){.nav .links{display:none}.nav .in{gap:10px;padding:13px 16px 10px}.nav .btn{padding:0 14px;min-height:40px;font-size:14px}.logo{font-size:14px;gap:8px}.logo svg{width:31px;height:35px}}
 </style>
-<nav class="nav"><div class="prog" id="prog" aria-hidden="true"><i><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="d f"></b><b class="d f"></b><svg viewBox="0 0 44 16"><path d="M37.5 8L54 4V12.5Z" fill="rgba(255,214,10,.3)"/><g transform="translate(-1 -9) scale(.25)"><path d="M20 88A20 20 0 0 1 60 88Z" fill="#070809"/><path d="M104 88A20 20 0 0 1 144 88Z" fill="#070809"/><path d="M10 86L8 74L12 66L22 64L40 60L64 50Q76 46 92 47L106 50L126 61L148 65L154 68L156 76L152 84L150 86L142 86A18 18 0 0 0 106 86L58 86A18 18 0 0 0 22 86Z" fill="#ffd60a"/><path d="M9 80L155 80L152 84L150 86L142 86A18 18 0 0 0 106 86L58 86A18 18 0 0 0 22 86L10 86Z" fill="rgba(0,0,0,.25)"/><path d="M44 60L64 51.5Q76 48 92 48.5L104 51L120 60.5Z" fill="#0e1216"/><path d="M140 65.5L153 68L152 71L139 68.5Z" fill="#fff"/><path d="M8 71L22 68.5L22 71L9 74Z" fill="#ff2a2a"/></g><g class="wl"><circle cx="9" cy="13" r="3.75" fill="#0b0c0e"/><circle cx="9" cy="13" r="2.1" fill="#3a3f46"/><path d="M6.9 13H11.1 M9 10.9V15.1" stroke="#e6e9ed" stroke-width=".7"/></g><g class="wl"><circle cx="30" cy="13" r="3.75" fill="#0b0c0e"/><circle cx="30" cy="13" r="2.1" fill="#3a3f46"/><path d="M27.9 13H32.1 M30 10.9V15.1" stroke="#e6e9ed" stroke-width=".7"/></g></svg></i></div><div class="in">
-  <a class="logo" href="#top" aria-label="Highway 99 Digital home"><svg viewBox="0 0 34 38" aria-hidden="true"><path d="M17 1C10 1 3 4 1 9c3 2 3 6 1 10-2 6 4 14 15 18 11-4 17-12 15-18-2-4-2-8 1-10C31 4 24 1 17 1z" fill="#ffd60a"/><path d="M17 4C11 4 6 6 4 9.5c2 2.5 2 6 .5 9.5-1.6 5 3 11 12.5 14.6C26.5 30 31 24 29.5 19c-1.5-3.5-1.5-7 .5-9.5C28 6 23 4 17 4z" fill="#0a7a42"/><text x="17" y="25" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="900" font-size="14" fill="#fff">99</text></svg>Highway 99 Digital</a>
+<nav class="nav"><div class="prog" id="prog" aria-hidden="true"><i><b class="d g1"></b><b class="d l g3"></b><b class="d g2"></b><b class="d g4"></b><b class="d l g1"></b><b class="d g3"></b><b class="d f g2"></b><b class="d f g4"></b><b class="d f g1"></b><b class="d f g3"></b><svg viewBox="0 0 44 16"><defs><linearGradient id="bm" x1="0" x2="1"><stop offset="0" stop-color="#ffe066" stop-opacity=".55"/><stop offset="1" stop-color="#ffe066" stop-opacity="0"/></linearGradient></defs><path d="M42.4 9.8L60 6V14.4Z" fill="url(#bm)"/><path d="M2.2 6.6L1.6 4.6H6.4L6 6.6Z" fill="#14161a"/><path d="M0.4 4.2H6.8L6.6 4.9H0.5Z" fill="#ffd60a"/><path d="M1.6 12.6L1 9.2L1.5 6.6L9.2 6.4L11.7 3.3Q14.4 2.3 18.2 2.4L20.8 2.8L28.6 6.9L37.2 7.9L41.8 9.2L43.3 10.6L42.6 12.6H37.2A4.3 4.3 0 0 0 28.6 12.6H13.4A4.3 4.3 0 0 0 4.8 12.6Z" fill="#ffd60a"/><path d="M1.2 10.6H43.2L42.6 12.6H37.2A4.3 4.3 0 0 0 28.6 12.6H13.4A4.3 4.3 0 0 0 4.8 12.6H1.6Z" fill="rgba(0,0,0,.28)"/><path d="M11 6.5L12.7 3.8Q15 3 18 3.1L20.4 3.4L26.8 6.8Z" fill="#0e1216"/><path d="M17.4 3.1V6.7" stroke="#ffd60a" stroke-width=".55"/><path d="M2.4 8.4H38.6" stroke="#16a34a" stroke-width=".7"/><path d="M39.2 8.4L42 9.4L41.9 10.1L39 9.2Z" fill="#fffbe0"/><path d="M1.15 7.2H2.9V8.8H1.2Z" fill="#ff2a2a"/><g class="wl"><circle cx="9.1" cy="13" r="3.75" fill="#0b0c0e"/><circle cx="9.1" cy="13" r="2.1" fill="#3a3f46"/><path d="M7 13H11.2M9.1 10.9V15.1" stroke="#e6e9ed" stroke-width=".7"/></g><g class="wl"><circle cx="32.9" cy="13" r="3.75" fill="#0b0c0e"/><circle cx="32.9" cy="13" r="2.1" fill="#3a3f46"/><path d="M30.8 13H35M32.9 10.9V15.1" stroke="#e6e9ed" stroke-width=".7"/></g></svg></i></div><div class="in">
+  <a class="logo" href="#top" aria-label="Highway 99 Digital home"><svg viewBox="-.6 -.6 35.2 40.2" aria-hidden="true"><defs><linearGradient id="lgy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe866"/><stop offset="1" stop-color="#f0bf00"/></linearGradient><linearGradient id="lgg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d8f4e"/><stop offset="1" stop-color="#065a30"/></linearGradient><clipPath id="lgc"><path d="M17 4C11 4 6 6 4 9.5c2 2.5 2 6 .5 9.5-1.6 5 3 11 12.5 14.6C26.5 30 31 24 29.5 19c-1.5-3.5-1.5-7 .5-9.5C28 6 23 4 17 4z"/></clipPath></defs><path d="M17 1C10 1 3 4 1 9c3 2 3 6 1 10-2 6 4 14 15 18 11-4 17-12 15-18-2-4-2-8 1-10C31 4 24 1 17 1z" fill="rgba(0,0,0,.55)" transform="translate(0 1.3)"/><path d="M17 1C10 1 3 4 1 9c3 2 3 6 1 10-2 6 4 14 15 18 11-4 17-12 15-18-2-4-2-8 1-10C31 4 24 1 17 1z" fill="url(#lgy)"/><path d="M17 4C11 4 6 6 4 9.5c2 2.5 2 6 .5 9.5-1.6 5 3 11 12.5 14.6C26.5 30 31 24 29.5 19c-1.5-3.5-1.5-7 .5-9.5C28 6 23 4 17 4z" fill="url(#lgg)" stroke="#0b0c0e" stroke-width="1"/><g clip-path="url(#lgc)"><rect x="0" y="3" width="34" height="6.6" fill="#ffd60a"/><rect x="0" y="9.6" width="34" height=".7" fill="#0b0c0e"/><ellipse cx="9" cy="13" rx="11" ry="4" fill="#fff" opacity=".08"/></g><path d="M17 4C11 4 6 6 4 9.5c2 2.5 2 6 .5 9.5-1.6 5 3 11 12.5 14.6C26.5 30 31 24 29.5 19c-1.5-3.5-1.5-7 .5-9.5C28 6 23 4 17 4z" fill="none" stroke="rgba(255,255,255,.5)" stroke-width=".45" transform="translate(17 19) scale(.86) translate(-17 -19)" clip-path="url(#lgc)"/><text x="17" y="8.3" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="4.3" letter-spacing=".9" fill="#073d21" style="font-stretch:125%">HWY</text><text x="17" y="25.6" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="13.5" fill="#fff" style="font-stretch:125%">99</text></svg>Highway 99 Digital</a>
   <div class="links"><a href="#showroom">Live demos</a><a href="#upgrade">Before &amp; after</a><a href="#services">Services</a><a href="#process">Process</a><a href="#work">Work</a></div>
   <a class="btn y" href="#contact">Free quote</a>
 </div></nav>
@@ -812,7 +820,7 @@ let wi=0;
 if(!still)setInterval(function(){wi=(wi+1)%WORDS.length;rot.classList.remove('rin');void rot.offsetWidth;rot.textContent=WORDS[wi];rot.classList.add('rin')},2400);
 
 const prog=document.getElementById('prog');let ticking=false;
-const onScroll=function(){if(ticking)return;ticking=true;requestAnimationFrame(function(){const h=document.documentElement.scrollHeight-innerHeight;prog.style.setProperty('--p',(h>0?Math.min(1,scrollY/h):0).toFixed(4));prog.classList.add('go');clearTimeout(window.__pt);window.__pt=setTimeout(function(){prog.classList.remove('go')},260);ticking=false})};
+const onScroll=function(){if(ticking)return;ticking=true;requestAnimationFrame(function(){const h=document.documentElement.scrollHeight-innerHeight;prog.style.setProperty('--p',(h>0?Math.min(1,scrollY/h):0).toFixed(4));prog.classList.add('go');clearTimeout(window.__pt);window.__pt=setTimeout(function(){prog.classList.remove('go')},420);ticking=false})};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 const glows=document.querySelectorAll('.glow');let gq=null;
